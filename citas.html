@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Citas - Veterinaria PetSalud</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #eaf6ff;
+      color: #333;
+      padding: 40px;
+    }
+
+    h1 {
+      color: #007bff;
+    }
+
+    form {
+      max-width: 400px;
+      margin-top: 20px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 15px;
+    }
+
+    input[type="text"],
+    input[type="date"],
+    input[type="time"] {
+      width: 100%;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    input[type="submit"] {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #0056b3;
+    }
+
+    a.boton {
+      display: inline-block;
+      margin-top: 30px;
+      text-decoration: none;
+      background-color: #28a745;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background-color 0.3s;
+    }
+
+    a.boton:hover {
+      background-color: #218838;
+    }
+  </style>
+</head>
+<body>
+  <h1>Agenda tu cita</h1>
+  <form>
+    <label>Nombre:<br><input type="text" name="nombre" required></label>
+    <label>Mascota:<br><input type="text" name="mascota" required></label>
+    <label>Fecha:<br><input type="date" name="fecha" required></label>
+    <label>Hora:<br><input type="time" name="hora" required></label>
+    <input type="submit" value="Reservar cita">
+  </form>
+  <a href="index.html" class="boton">⬅ Volver al inicio</a>
+</body>
+</html>

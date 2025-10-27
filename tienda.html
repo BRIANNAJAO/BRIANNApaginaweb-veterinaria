@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Nuestra tienda - Veterinaria PetSalud</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to bottom, #eaf6ff, #ffffff);
+            color: #333;
+            padding: 40px;
+            scroll-behavior: smooth;
+        }
+
+        h1 {
+            color: #007bff;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        ul {
+            font-size: 18px;
+            line-height: 1.8;
+            list-style-type: disc;
+            max-width: 600px;
+            margin: 0 auto 40px auto;
+        }
+
+        ul li a {
+            text-decoration: none;
+            color: #333;
+            cursor: pointer;
+            transition: color 0.2s;
+            font-weight: 600;
+        }
+
+        ul li a:hover {
+            color: #007bff;
+        }
+
+        section {
+            margin-top: 40px;
+            padding: 25px;
+            background: #f0f8ff;
+            border-radius: 15px;
+            box-shadow: 0 6px 15px rgba(0, 123, 255, 0.2);
+            transition: transform 0.3s;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+        }
+
+        section h2 {
+            color: #007bff;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .galeria {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 15px;
+        }
+
+        .galeria img {
+            width: 150px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .galeria img:hover {
+            transform: scale(1.1);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .precio {
+            text-align: center;
+            font-size: 18px;
+            color: #333;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        a.boton {
+            display: inline-block;
+            margin: 30px auto 0 auto;
+            text-decoration: none;
+            background-color: #28a745;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 10px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+            display: block;
+            width: fit-content;
+        }
+
+        a.boton:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Nuestra tienda</h1>
+
+    <section id="alimento">
+        <h2>Alimento para perros y gatos</h2>
+        <div class="galeria">
+            <div>
+                <img src="comida para perro.jpg" alt="Alimento perro 1" />
+                <p class="precio">$150</p>
+            </div>
+            <div>
+                <img src="img/alimento para gatos.jpeg" alt="Alimento gato 1" />
+                <p class="precio">$100</p>
+            </div>
+        </div>
+        
+        <p>Ofrecemos alimentos en bolsa balanceados para todas las edades para perro y gato.
+           de 85kg a 10,1kg 
+        </p>
+    </section>
+
+    <section id="juguetes">
+        <h2>Juguetes</h2>
+        <div class="galeria">
+            <div>
+                <img src="img/juguete de perro.jpeg" alt="Juguete perro" />
+                <p class="precio">$60</p>
+            </div>
+            <div>
+                <img src="img/juguetes de gatos.jpeg" alt="Juguete gato" />
+                <p class="precio">$80</p>
+                
+            </div>
+        </div>
+        <p>Juguetes seguros y divertidos para estimular la mente y el ejercicio de tu mascota.</p>
+    </section>
+
+    <section id="accesorios">
+        <h2>Accesorios (correas, camas, transportadoras)</h2>
+        <div class="galeria">
+            <div>
+                <img src="img/correas.jpeg" alt="Correa perro" />
+                <p class="precio">$200</p>
+            </div>
+            <div>
+                <img src="img/camas.jpg" alt="Transportadora gato" />
+                <p class="precio">$800</p>
+            </div>
+            <div>
+                <img src="img/bolsa trasnportadora.jpeg" alt="Cama mascota" />
+                <p class="precio">$700</p>
+            </div>
+        </div>
+        <p>Accesorios de calidad para la comodidad y seguridad de tu mascota.</p>
+    </section>
+
+    <section id="ropa">
+        <h2>Ropa para mascotas</h2>
+        <div class="galeria">
+            <div>
+                <img src="img/ropa de mascota.jpeg" alt="Ropa perro" />
+                <p class="precio">$100</p>
+            </div>
+            <div>
+                <img src="img/ropa de gato.jpeg" alt="Ropa gato" />
+                <p class="precio">$100</p>
+            </div>
+            <div>
+                <img src="img/ropa para perro2.webp" alt="Abrigo mascota" />
+                <p class="precio">$150</p>
+            </div>
+        </div>
+        <p>Ropa cómoda y divertida para mantener a tu mascota abrigada y con estilo.</p>
+    </section>
+
+    <section id="higiene">
+        <h2>Productos de higiene</h2>
+        <div class="galeria">
+            <div>
+                <img src="img/producto de higiene.jpeg" alt="kit Champú mascota" />
+                <p class="precio">$1500</p>
+            </div>
+            <div>
+                <img src="img/cepillo de perro.jpeg" alt="Cepillo mascota" />
+                <p class="precio">$150</p>
+            </div>
+            <div>
+                <img src="img/toallas para perro.jpg" alt="Toallas mascota" />
+                <p class="precio">$250</p>
+            </div>
+        </div>
+        <p>Productos de higiene kit como champús, cepillos y toallas para mantener a tu mascota limpia y saludable.</p>
+    </section>
+
+    <a href="index.html" class="boton">⬅ Volver al inicio</a>
+</body>
+</html>
